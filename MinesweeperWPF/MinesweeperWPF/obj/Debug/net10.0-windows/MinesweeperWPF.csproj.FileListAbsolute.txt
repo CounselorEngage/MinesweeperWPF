@@ -1,0 +1,58 @@
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF_MarkupCompile.cache
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.exe
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.deps.json
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.runtimeconfig.json
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.pdb
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.g.resources
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.AssemblyInfoInputs.cache
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.AssemblyInfo.cs
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.csproj.CoreCompileInputs.cache
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\refint\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.pdb
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.genruntimeconfig.cache
+C:\Users\koshi\Desktop\MinesweeperWPF\MinesweeperWPF\obj\Debug\net10.0-windows\ref\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF_MarkupCompile.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.exe
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.deps.json
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.runtimeconfig.json
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.pdb
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.g.resources
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.AssemblyInfoInputs.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.AssemblyInfo.cs
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.csproj.CoreCompileInputs.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\refint\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.pdb
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.genruntimeconfig.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия\MinesweeperWPF\obj\Debug\net10.0-windows\ref\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.exe
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.deps.json
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.runtimeconfig.json
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\bin\Debug\net10.0-windows\MinesweeperWPF.pdb
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF_MarkupCompile.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.g.resources
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.AssemblyInfoInputs.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.AssemblyInfo.cs
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.csproj.CoreCompileInputs.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\refint\MinesweeperWPF.dll
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.pdb
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\MinesweeperWPF.genruntimeconfig.cache
+C:\Users\koshi\Desktop\MinesweeperWPF — копия — копия\MinesweeperWPF\obj\Debug\net10.0-windows\ref\MinesweeperWPF.dll
